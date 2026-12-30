@@ -115,6 +115,7 @@
         "language_clojure": {},
         "language_cmake": {},
         "language_containerfile": {},
+        "language_dockerfile": {},
         "language_crystal": {},
         "language_csharp": {},
         "language_cue": {},
@@ -906,6 +907,20 @@
       "id": "language_containerfile",
       "mod_version": "3",
       "remote": "https://github.com/FilBot3/lite-xl-language-containerfile:ae4eddc3f3fa1a0db56344b3b6db0ec0f2283880",
+      "tags": [
+        "language"
+      ],
+      "version": "0.1"
+    },
+    {
+      "description": "Syntax for [Dockerfile](https://docs.docker.com/reference/dockerfile.md)",
+      "id": "language_dockerfile",
+      "mod_version": "3",
+      "path": "plugins/language_dockerfile.lua",
+      "extra": {
+        "author": "deejayy",
+        "license": "MIT"
+      },
       "tags": [
         "language"
       ],
